@@ -2,6 +2,26 @@ apiVersion: v1
 entries:
   vllm-stack:
   - apiVersion: v2
+    created: "2026-12-14T16:13:54.166066294Z"
+    dependencies:
+    - condition: kube-prometheus-stack.enabled
+      name: kube-prometheus-stack
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 82.4.3
+    - condition: prometheus-adapter.enabled
+      name: prometheus-adapter
+      repository: oci://ghcr.io/prometheus-community/charts
+      version: 5.3.0
+    description: The stack deployment of vLLM
+    digest: 0ccdc5d8ed32f26caa1166fd0cc203ee23fcb3ecd7e0a4d6b0c83bf7cbb5af04
+    maintainers:
+    - name: apostac
+    name: vllm-stack
+    type: application
+    urls:
+    - vllm-stack-0.1.31.tgz
+    version: 0.1.31
+  - apiVersion: v2
     created: "2026-12-07T16:11:43.551652407Z"
     dependencies:
     - condition: kube-prometheus-stack.enabled
@@ -632,4 +652,4 @@ entries:
     urls:
     - vllm-stack-0.0.2.tgz
     version: 0.0.2
-generated: "2026-12-07T16:11:43.551993239Z"
+generated: "2026-12-14T16:13:54.16620264Z"
